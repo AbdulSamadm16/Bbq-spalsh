@@ -1,0 +1,151 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: 'Source Sans Pro','sans-serif';
+    color: #404040;
+    text-align: center;
+    font-size: 1rem;
+}
+.intro{
+    background-image: url(./images/ribs.jpg);
+    background-blend-mode:multiply;
+    background-color: rgba(129, 6, 6, 0.58);
+     background-size: cover;
+     background-position: center;
+    padding: 0 0.25em 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 50vh;
+
+}
+h1{
+    font-weight: 300;
+    font-size: 2.25rem;
+    color: #fff;
+    margin: 0;
+}
+h2{
+     font-size: 1.3125rem;
+     margin: 0;
+}
+h1+P{
+     font-size: 1.3125rem;
+     font-weight: 900;
+     color: #f18119;
+     margin: 0;
+     text-transform: uppercase;
+}
+/* h2+p{
+     font-weight: 900;
+    color: #f18119;
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin-top: 0;
+   
+} */
+.top-text{
+    font-size: 0.625rem;
+    font-weight: 900;
+    color:#f18119; 
+    text-transform: uppercase;
+    order: -1;
+    border-top: 5px solid #f18119 ;
+    padding-top: 2px;
+    border-image:linear-gradient(to left, #ff713b,#ffa51d)1 ;
+}
+.fine-print{
+    font-size: 0.625rem;
+    letter-spacing: 1px;  
+}
+strong{
+    font-weight: 400;
+}
+/* part-2 */
+.main-content{
+    padding: 2em 1em;
+    
+}
+.main-content >*,.intro >*{
+    max-width: 400px;
+    margin: 0 auto;
+}
+.main-body{
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.email-collector{
+    max-width: 300px;
+    width: 80%;
+  
+}
+input,.btn{
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: .75em;
+}
+input{
+    padding: .6em;
+    text-align: center;
+    font-family: inherit;
+    transform: scale(1);
+    transition:all 500ms ;
+}
+input:hover,
+input:focus{
+    transform: scale(1.1);
+}
+.btn{
+    padding: 1em;
+    text-transform: uppercase;
+    font-size: 0.625rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+}
+.btn-primary{
+    color: #FFF;
+    background: linear-gradient(to left, #ff713b,#ffa51d);
+    transform: scale(1);
+    transition: all 500ms;
+    
+}
+.btn-primary:hover,
+.btn-primary:focus{
+    background: linear-gradient(to right, #ff713b,#ffa51d);
+    color: #000;
+    transform: scale(1.1);
+
+}
+
+
+@media(min-width:500px){
+    body{
+        font-size: 1.125rem;
+        display: flex;
+    }
+    h1{
+        font-size: 3.5rem;
+    }
+    h1+p{
+        font-size: 1.5rem;
+    }
+    .intro{
+        width: 50%;
+        min-height: 100vh;
+    }
+    .main-content{
+        width: 50%;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+
+}
+
